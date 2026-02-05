@@ -1,0 +1,113 @@
+{
+  "kind": "build_request",
+  "title": "Romantic Valentine prompt page with evasive No button and meme reveal on Yes",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-purpose Valentine prompt page that asks: “Will you be my Valentine?” and presents exactly two interactive options: “Yes” and “No”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create an interactive web page as a surprise for my girlfriend. The page should be simple, romantic-themed, and have only one purpose: to ask her to be my Valentine.\n\nThere should be two options: Yes or No."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On initial load, the page shows only one main prompt: “Will you be my Valentine?”",
+        "Two options are visible: “Yes” and “No”.",
+        "No additional app pages, menus, or unrelated content are shown."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement an evasive “No” option such that when the user hovers (or attempts to interact via pointer/touch) with “No”, it moves to a new position to avoid being clicked.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When she hovers her cursor over No, it should move away so she cannot click it, forcing her to click only on Yes."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hovering the pointer over “No” causes the “No” option to move away before it can be clicked.",
+        "The “No” option remains visible on-screen after moving (does not disappear).",
+        "Behavior works in Chrome on iPad (touch interaction should also trigger repositioning so “No” is difficult/impossible to press)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "When the user clicks “Yes”, replace the choices with a meme image that displays the text: “Good choice ❤️”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When she clicks Yes, show her a meme image telling her “Good choice ❤️”."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking “Yes” hides or disables both “Yes” and “No” options.",
+        "A meme-style image is displayed that includes the exact text “Good choice ❤️”.",
+        "No backend calls are required for the reveal; it is immediate and fully client-side."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Apply a romantic pink-and-white visual theme (background, typography, buttons, spacing) and ensure the page is responsive and runs smoothly in Chrome on iPad.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "The page should be themed romantically with a pink and white color scheme and be fully interactive using HTML, CSS, and JavaScript so that I can easily run it on my iPad using Chrome."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The primary palette is pink and white, with a romantic feel.",
+        "Layout is responsive and usable at iPad viewport sizes in Chrome (no overlapping or off-screen buttons).",
+        "Animations/transitions (including the evasive movement) perform smoothly without noticeable jank."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add the generated meme image as a static frontend asset under frontend/public/assets/generated and render it from the frontend without routing through the backend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "show her a meme image telling her “Good choice ❤️”."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A generated image file exists in frontend/public/assets/generated with the specified filename.",
+        "The frontend references the static asset via a public path and displays it after “Yes” is clicked.",
+        "No Motoko/backend storage or image serving is introduced for this asset."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text.",
+    "Do not modify files under frontend/src/components/ui or the immutable hook/entrypoint paths listed in SYSTEM_CONTEXT.",
+    "Backend must remain single-actor; do not add additional backend services (and do not add backend requirements unless necessary)."
+  ],
+  "nonGoals": [
+    "Adding Internet Identity authentication.",
+    "Storing responses, analytics, or collecting any user data.",
+    "Providing a way to successfully click “No” (the intended behavior is to evade selection)."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Meme-style image with the text “Good choice ❤️” on a romantic pink/white background (good-choice-meme.dim_1200x800.png)"
+    ],
+    "edits": []
+  }
+}

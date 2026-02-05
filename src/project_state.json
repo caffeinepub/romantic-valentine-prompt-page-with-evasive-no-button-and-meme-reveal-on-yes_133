@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Interactive romantic-themed Valentine proposal web page (HTML/CSS/JS) with Yes/No choices, evasive No button, and a meme image reveal on Yes; designed to run in Chrome on iPad.",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-purpose-valentine-prompt-page-that-asks-will-you-be-my-valentine-and-presents-exactly-two-interactive-options-yes-and-no",
+      "title": "Create a single-purpose Valentine prompt page that asks: “Will you be my Valentine?” and presents exactly two interactive options: “Yes” and “No”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-evasive-no-option-such-that-when-the-user-hovers-or-attempts-to-interact-via-pointer-touch-with-no-it-moves-to-a-new-position-to-avoid-being-clicked",
+      "title": "Implement an evasive “No” option such that when the user hovers (or attempts to interact via pointer/touch) with “No”, it moves to a new position to avoid being clicked.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-yes-replace-the-choices-with-a-meme-image-that-displays-the-text-good-choice",
+      "title": "When the user clicks “Yes”, replace the choices with a meme image that displays the text: “Good choice ❤️”.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-romantic-pink-and-white-visual-theme-background-typography-buttons-spacing-and-ensure-the-page-is-responsive-and-runs-smoothly-in-chrome-on-ipad",
+      "title": "Apply a romantic pink-and-white visual theme (background, typography, buttons, spacing) and ensure the page is responsive and runs smoothly in Chrome on iPad.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-generated-meme-image-as-a-static-frontend-asset-under-frontend-public-assets-generated-and-render-it-from-the-frontend-without-routing-through-the-backend",
+      "title": "Add the generated meme image as a static frontend asset under frontend/public/assets/generated and render it from the frontend without routing through the backend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a simple romantic interactive Valentine web page with a single prompt asking her to be your Valentine",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Provide Yes and No options, where hovering over No makes it move away to prevent clicking",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "On Yes click, reveal a meme-style image with the text “Good choice ❤️”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Apply a pink-and-white romantic theme and ensure it runs smoothly in Chrome on iPad",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "architecturalNotes": [],
+  "knownIssues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Meme-style image with the text “Good choice ❤️” on a romantic pink/white background (good-choice-meme.dim_1200x800.png)",
+  "generatedImages": [
+    {
+      "filename": "good-choice-meme.dim_1200x800.png",
+      "description": "Meme-style image with the text “Good choice ❤️” on a romantic pink/white background",
+      "targetWidth": 1200,
+      "targetHeight": 800
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Romantic Valentine prompt page with evasive No button and meme reveal on Yes",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0,
+  "requiresBackendChanges": false,
+  "requiresFrontendChanges": true
+}

@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main app component that renders the ValentinePromptPage as the sole view with no routing or navigation.",
+  "frontend/src/pages/ValentinePromptPage.tsx": "Interactive Valentine's Day page with a romantic prompt, a \"Yes\" button, and an evasive \"No\" button that moves away on hover/touch; reveals a meme image when \"Yes\" is clicked.",
+  "frontend/src/index.css": "Global styles with a romantic pink-and-white OKLCH color system optimized for both light and dark modes, maintaining the romantic aesthetic throughout.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic pink theme tokens and custom animations for smooth interactions."
+}

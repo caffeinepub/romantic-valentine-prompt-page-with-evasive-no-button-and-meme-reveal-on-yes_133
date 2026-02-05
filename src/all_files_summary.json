@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor, serving as a placeholder backend canister with no logic implemented.",
+  "feature_evidence.json": "Documents implemented frontend features, mapping requirements to files, components, and test IDs with high confidence.",
+  "frontend-file-summaries.txt": "Provides brief human-written summaries of key frontend source files and their responsibilities.",
+  "frontend/index.css": "Defines global Tailwind base styles and extensive OKLCH color variables for light and dark themes.",
+  "frontend/index.html": "HTML entry point that sets metadata and mounts the React app to the root div.",
+  "frontend/src/App.tsx": "Root React component that renders the ValentinePromptPage as the only view.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches a backend actor based on the current Internet Identity using React Query.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Implements Internet Identity authentication context, handling login, logout, identity persistence, and status tracking.",
+  "frontend/src/index.css": "Global Tailwind CSS styles defining a romantic pink-and-white theme and custom float animation.",
+  "frontend/src/main.tsx": "Application bootstrap that initializes React Query, Internet Identity provider, and renders the App.",
+  "frontend/src/pages/ValentinePromptPage.tsx": "Interactive Valentine prompt page with a Yes/No choice, evasive No button behavior, and a meme reveal after Yes is clicked.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration enabling class-based dark mode, scanning frontend files, and extending the theme with custom OKLCH color tokens, radii, shadows, accordion animations, and container settings, plus typography, container queries, and animation plugins.",
+  "project_state.json": "Project metadata describing a romantic Valentine interactive web page, listing existing and requested features, image requirements, and frontend-only scope, including an evasive No button and a meme reveal on Yes."
+}

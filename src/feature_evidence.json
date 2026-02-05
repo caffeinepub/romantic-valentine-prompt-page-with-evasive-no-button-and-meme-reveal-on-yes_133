@@ -1,0 +1,98 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-purpose-valentine-prompt-page-that-asks-will-you-be-my-valentine-and-presents-exactly-two-interactive-options-yes-and-no",
+      "featureTitle": "Create a single-purpose Valentine prompt page that asks: “Will you be my Valentine?” and presents exactly two interactive options: “Yes” and “No”.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ValentinePromptPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-an-evasive-no-option-such-that-when-the-user-hovers-or-attempts-to-interact-via-pointer-touch-with-no-it-moves-to-a-new-position-to-avoid-being-clicked",
+      "featureTitle": "Implement an evasive “No” option such that when the user hovers (or attempts to interact via pointer/touch) with “No”, it moves to a new position to avoid being clicked.",
+      "files": [
+        "frontend/src/pages/ValentinePromptPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-when-the-user-clicks-yes-replace-the-choices-with-a-meme-image-that-displays-the-text-good-choice",
+      "featureTitle": "When the user clicks “Yes”, replace the choices with a meme image that displays the text: “Good choice ❤️”.",
+      "files": [
+        "frontend/src/pages/ValentinePromptPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-romantic-pink-and-white-visual-theme-background-typography-buttons-spacing-and-ensure-the-page-is-responsive-and-runs-smoothly-in-chrome-on-ipad",
+      "featureTitle": "Apply a romantic pink-and-white visual theme (background, typography, buttons, spacing) and ensure the page is responsive and runs smoothly in Chrome on iPad.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/ValentinePromptPage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-generated-meme-image-as-a-static-frontend-asset-under-frontend-public-assets-generated-and-render-it-from-the-frontend-without-routing-through-the-backend",
+      "featureTitle": "Add the generated meme image as a static frontend asset under frontend/public/assets/generated and render it from the frontend without routing through the backend.",
+      "files": [
+        "frontend/src/pages/ValentinePromptPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

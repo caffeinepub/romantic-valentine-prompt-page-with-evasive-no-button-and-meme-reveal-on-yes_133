@@ -1,0 +1,112 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine prompt page with evasive No and meme reveal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a single-purpose Valentine prompt page with exactly two interactive options (Yes/No).",
+      "acceptanceCriteria": [
+        "On initial load, the page shows only one main prompt: “Will you be my Valentine?”",
+        "Two options are visible: “Yes” and “No”.",
+        "No additional app pages, menus, or unrelated content are shown."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app root to render only the Valentine prompt experience (no extra pages, menus, or navigation)."
+        },
+        {
+          "path": "frontend/src/pages/ValentinePromptPage.tsx",
+          "operation": "create",
+          "description": "Create the single-purpose Valentine prompt page UI with the exact prompt text and exactly two visible interactive options: “Yes” and “No”."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire ValentinePromptPage into the app root so it is the only rendered view."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Make the “No” option evasive by moving it to a new on-screen position on hover/pointer/touch interactions.",
+      "acceptanceCriteria": [
+        "Hovering the pointer over “No” causes the “No” option to move away before it can be clicked.",
+        "The “No” option remains visible on-screen after moving (does not disappear).",
+        "Behavior works in Chrome on iPad (touch interaction should also trigger repositioning so “No” is difficult/impossible to press)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ValentinePromptPage.tsx",
+          "operation": "modify",
+          "description": "Implement evasive “No” behavior using pointer-first events (e.g., pointerenter/pointerdown) and touch-friendly triggers to reposition the “No” button within a bounded container while keeping it visible on-screen."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "On “Yes” click, replace choices with a meme image that includes the exact text “Good choice ❤️”.",
+      "acceptanceCriteria": [
+        "Clicking “Yes” hides or disables both “Yes” and “No” options.",
+        "A meme-style image is displayed that includes the exact text “Good choice ❤️”.",
+        "No backend calls are required for the reveal; it is immediate and fully client-side."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ValentinePromptPage.tsx",
+          "operation": "modify",
+          "description": "Add client-only state so clicking “Yes” hides/disables both options and immediately renders the generated meme image from the static asset path."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Apply a romantic pink-and-white theme with responsive layout and smooth interactions suitable for Chrome on iPad.",
+      "acceptanceCriteria": [
+        "The primary palette is pink and white, with a romantic feel.",
+        "Layout is responsive and usable at iPad viewport sizes in Chrome (no overlapping or off-screen buttons).",
+        "Animations/transitions (including the evasive movement) perform smoothly without noticeable jank."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add global styling for a romantic pink-and-white theme (background, typography defaults, button baseline styles) and ensure responsive spacing/typography without introducing extra pages or UI chrome."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend theme tokens (colors/shadows/radius as needed) to support a consistent pink-and-white romantic look while keeping layout responsive."
+        },
+        {
+          "path": "frontend/src/pages/ValentinePromptPage.tsx",
+          "operation": "modify",
+          "description": "Refine layout and motion (e.g., container bounds for the evasive button, transitions that avoid jank) to remain usable on iPad Chrome viewport sizes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add the generated meme image as a static asset under frontend/public/assets/generated and render it directly from the frontend.",
+      "acceptanceCriteria": [
+        "A generated image file exists in frontend/public/assets/generated with the specified filename.",
+        "The frontend references the static asset via a public path and displays it after “Yes” is clicked.",
+        "No Motoko/backend storage or image serving is introduced for this asset."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/good-choice-meme.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated static meme image asset at frontend/public/assets/generated/good-choice-meme.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/src/pages/ValentinePromptPage.tsx",
+          "operation": "modify",
+          "description": "Reference and render the static asset frontend/public/assets/generated/good-choice-meme.dim_1200x800.png after “Yes” is clicked, with no backend involvement."
+        }
+      ]
+    }
+  ]
+}
